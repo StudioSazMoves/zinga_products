@@ -1,0 +1,63 @@
+name: zinga_products
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Cupertino Icons
+  cupertino_icons: ^1.0.8
+
+  # Navigation & Routing
+  go_router: ^17.3.0
+
+  # Firebase Ecosystem (Strictly Matched Versions)
+  firebase_core: ^4.12.1
+  firebase_auth: ^6.5.6
+  cloud_firestore: ^6.8.0
+  firebase_storage: ^13.4.5
+
+  # State Management & Utilities
+  flutter_riverpod: ^3.4.2
+  intl: ^0.20.3
+  shared_preferences: ^2.5.5
+
+  # Enterprise Immutable Models & Architecture Support
+  equatable: ^2.0.5
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  audioplayers: ^6.8.1
+  fl_chart: ^1.2.0
+  file_picker: ^11.0.3
+
+  # 🔴 Cloudinary API Uploads සඳහා අත්‍යවශ්‍ය (මම අලුතින් එකතු කළා)
+  http: ^1.2.0
+  url_launcher: ^6.3.2
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Flutter Lints
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 🔴 මෙන්න ලෝගෝ එක ඇප් එකට ඇතුලත් කරපු නිවැරදි තැන!
+  assets:
+    - assets/images/zinga_products.png  # 🔴 images කියන කෑල්ල එකතු කරන්න
+
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf

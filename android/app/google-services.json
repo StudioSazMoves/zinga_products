@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "775486030987",
+    "project_id": "zinga-products",
+    "storage_bucket": "zinga-products.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775486030987:android:1e5109cd06e01f3dadc08e",
+        "android_client_info": {
+          "package_name": "com.example.zinga_products"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQy7xK67Uebj-EXrXwi0f1ssAEIra4cXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775486030987:android:bde237e2d921f7d4adc08e",
+        "android_client_info": {
+          "package_name": "com.zinga.products.zinga_products"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQy7xK67Uebj-EXrXwi0f1ssAEIra4cXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

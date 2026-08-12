@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "zinga-products",
+          "appId": "1:775486030987:android:1e5109cd06e01f3dadc08e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "zinga-products",
+          "configurations": {
+            "android": "1:775486030987:android:1e5109cd06e01f3dadc08e",
+            "ios": "1:775486030987:ios:cbd4d465b04d735cadc08e",
+            "macos": "1:775486030987:ios:cbd4d465b04d735cadc08e",
+            "web": "1:775486030987:web:5183dd34ff247a08adc08e",
+            "windows": "1:775486030987:web:5183dd34ff247a08adc08e"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

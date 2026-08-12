@@ -1,0 +1,47 @@
+=========================================================
+ZINGA ERP & CUSTOMER STOREFRONT - MASTER ARCHITECTURE DOC
+=========================================================
+Last Updated: August 2026
+
+1. PROJECT STRUCTURE & ROUTES (Based on main.dart):
+- App Name: ZINGA PRODUCTS (ZingaErpApp)
+- Theme Colors:
+  * Primary Gold: Color(0xFFD4AF37)
+  * Dark Green: Color(0xFF0F3E21)
+- Route '/': CustomerStorefrontScreen (Main E-commerce Website for Customers)
+- Route '/admin': AdminAuthWrapper -> AdminLoginScreen or MainLayout (Secure Admin ERP Portal)
+
+2. FIREBASE COLLECTIONS & DATABASE STRUCTURE:
+- products: { name, price, stock, qty, category, image, description, addedAt }
+- orders: { customerName, phone, address, items(list), subTotal, discount, totalAmount, pointsUsed, pointsEarned, status(Pending/Processing/Delivered/Cancelled), orderType(Web/POS), orderDate }
+- customers: { name, phone, points, joinedAt }
+- media_assets: { name, url, format, type, uploadedAt }
+- procurements: { itemName, supplier, quantity, totalCost, notes, purchaseDate }
+
+3. MAIN ERP MODULES & FEATURES:
+
+A) Customer Web Store (lib/features/storefront/presentation/screens/customer_storefront_screen.dart)
+   - Features: Hero Banner, Interactive Categories, Auto Qty/Cart, WhatsApp Checkout, Animated Product Popup with Hover scale/shadow effects.
+
+B) Admin Dashboard (lib/features/dashboard/presentation/screens/dashboard_screen.dart)
+   - Features: Live Total Revenue, Pending Orders Counter, Low Stock Alerts (Red zone), Recent Orders List.
+
+C) Inventory Management (lib/features/inventory/presentation/screens/inventory_management_screen.dart)
+   - Features: Add/Edit/Delete products, Stock levels, Direct Image URL input, Rich Description box.
+
+D) POS Billing (Point of Sale) (lib/features/pos/presentation/screens/pos_billing_screen.dart)
+   - Features: Split-screen (Products Left, Cart Right), Search customer by phone, Auto Loyalty points discount apply, Auto inventory stock deduction on checkout.
+
+E) Order Management (lib/features/orders/presentation/screens/order_management_screen.dart)
+   - Features: Real-time Web order tracking, Dropdown to change status, Detailed popup for order items & customer info.
+
+F) Loyalty Program (lib/features/loyalty/presentation/screens/loyalty_management_screen.dart)
+   - Features: Add customer, Search by phone, Quick add/redeem points (+/- 100), Auto Tiers (Gold VIP/Silver based on points).
+
+G) Central Media Hub (lib/features/media/presentation/screens/media_hub_screen.dart)
+   - Features: Direct Cloudinary API upload (cloud: dbusjlwse, preset: zinga_preset), One-click Copy Link, Integrated Audio player, Animated Grid.
+
+H) Procurement & Suppliers (lib/features/procurement/presentation/screens/procurement_management_screen.dart)
+   - Features: Log raw materials (Alibaba/Daraz/Local), Track costs, Manage supplier inputs.
+
+=========================================================
