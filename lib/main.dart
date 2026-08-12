@@ -10,10 +10,10 @@ import 'core/optimization/performance_optimizer.dart';
 import 'core/theme/theme_provider.dart';
 import 'core/widgets/app_logo.dart';
 
-import 'features/storefront/presentation/screens/customer_storefront_screen.dart'; // E-commerce Storefront එක
+import 'features/storefront/presentation/screens/customer_storefront_screen.dart';
 
-// 🔴 මෙන්න මේක තමයි අපි අලුතින්ම හදපු අපේ සුපිරි Layout එක ලින්ක් කරන තැන
-import 'main_layout.dart';
+// 🔴 අලුත්: Admin Dashboard එක මෙතනින් Import කරගන්නවා
+import 'features/admin/presentation/screens/admin_dashboard_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -57,14 +57,13 @@ class ZingaErpApp extends ConsumerWidget {
 
       initialRoute: '/',
       routes: {
-        '/': (context) => const CustomerStorefrontScreen(), // සාමාන්‍ය වෙබ්සයිට් එක
-        '/admin': (context) => const AdminAuthWrapper(), // ඇඩ්මින් ලොගින් එක සහ ERP එක
+        '/': (context) => const CustomerStorefrontScreen(),
+        '/admin': (context) => const AdminAuthWrapper(),
       },
     );
   }
 }
 
-// Admin Auth Wrapper: ඇඩ්මින් ලොග් වෙලාද නැද්ද යන්න පරීක්ෂා කිරීම
 class AdminAuthWrapper extends StatelessWidget {
   const AdminAuthWrapper({super.key});
 
@@ -82,9 +81,9 @@ class AdminAuthWrapper extends StatelessWidget {
           );
         }
 
-        // 🔴 ලොග් වෙලා නම්, අපි අලුතින් හදපු MainLayout එකට යවනවා!
+        // 🔴 ලොග් වෙලා නම් කෙලින්ම අලුත් Admin Dashboard එකට යනවා!
         if (snapshot.hasData) {
-          return const MainLayout();
+          return const AdminDashboardScreen();
         }
         return const AdminLoginScreen();
       },
@@ -92,7 +91,6 @@ class AdminAuthWrapper extends StatelessWidget {
   }
 }
 
-/// Admin Login Screen - Updated with Official Zinga Logo
 class AdminLoginScreen extends StatefulWidget {
   const AdminLoginScreen({super.key});
 
